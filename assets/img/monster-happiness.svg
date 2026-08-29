@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 290" role="img" aria-label="快乐的情绪小怪兽">
+  <defs>
+    <filter id="crayon-hap" x="-12%" y="-12%" width="124%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2"/>
+    </filter>
+    <radialGradient id="bodyGradHap" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#fde08a"/>
+      <stop offset="55%" stop-color="#F4C95D"/>
+      <stop offset="100%" stop-color="#d9a83a"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#crayon-hap)">
+    <!-- 脚 -->
+    <path d="M92 256 Q86 274 100 276 Q114 276 112 258 Z" fill="#d9a83a" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M148 258 Q146 276 160 276 Q174 274 168 256 Z" fill="#d9a83a" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 手臂（举起） -->
+    <path d="M58 175 Q38 158 42 138 Q46 128 56 134 Q54 150 64 168 Z" fill="url(#bodyGradHap)" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M202 175 Q222 158 218 138 Q214 128 204 134 Q206 150 196 168 Z" fill="url(#bodyGradHap)" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 身体 -->
+    <path d="M130 92 C74 92 50 142 50 186 C50 236 84 262 130 262 C176 262 210 236 210 186 C210 142 186 92 130 92 Z" fill="url(#bodyGradHap)" stroke="#8a6a20" stroke-width="3" stroke-linejoin="round"/>
+    <!-- 角 -->
+    <path d="M94 96 L86 62 L110 88 Z" fill="#d9a83a" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M166 96 L174 62 L150 88 Z" fill="#d9a83a" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 腮红 -->
+    <ellipse cx="78" cy="188" rx="11" ry="6.5" fill="#f2a6c2" opacity="0.65" stroke="none"/>
+    <ellipse cx="182" cy="188" rx="11" ry="6.5" fill="#f2a6c2" opacity="0.65" stroke="none"/>
+    <!-- 眉毛（上扬） -->
+    <path d="M88 130 Q98 120 114 126" fill="none" stroke="#8a6a20" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M146 126 Q162 120 172 130" fill="none" stroke="#8a6a20" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- 眼睛（弯弯笑眼） -->
+    <path d="M90 156 Q104 144 118 156" fill="none" stroke="#8a6a20" stroke-width="4" stroke-linecap="round"/>
+    <path d="M142 156 Q156 144 170 156" fill="none" stroke="#8a6a20" stroke-width="4" stroke-linecap="round"/>
+    <!-- 嘴巴（大笑，露尖牙） -->
+    <path d="M104 196 Q130 224 156 196 Q152 214 130 218 Q108 214 104 196 Z" fill="#8a4a3a" stroke="#8a6a20" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M116 198 L120 210 L124 198 Z" fill="#fff" stroke="none"/>
+    <path d="M136 198 L140 210 L144 198 Z" fill="#fff" stroke="none"/>
+  </g>
+</svg>

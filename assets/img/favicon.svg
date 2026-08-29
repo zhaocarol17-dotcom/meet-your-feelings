@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#f5f0e7"/>
+  <!-- yellow blob -->
+  <path d="M14 18 Q34 2 50 14 Q60 30 48 44 Q30 56 14 44 Q2 32 14 18 Z" fill="#f3c83f" opacity="0.95"/>
+  <!-- blue blob -->
+  <path d="M8 40 Q22 30 34 42 Q44 52 34 60 Q18 66 8 54 Q2 48 8 40 Z" fill="#4f78ad"/>
+  <!-- pink blob -->
+  <path d="M44 34 Q56 30 60 42 Q62 54 50 58 Q40 60 40 48 Q40 38 44 34 Z" fill="#ec8e99"/>
+  <!-- little eyes + smile -->
+  <circle cx="27" cy="30" r="2.4" fill="#25231f"/>
+  <circle cx="38" cy="31" r="2.4" fill="#25231f"/>
+  <path d="M28 38 Q33 43 38 38" stroke="#25231f" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+</svg>

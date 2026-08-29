@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 290" role="img" aria-label="悲伤的情绪小怪兽">
+  <defs>
+    <filter id="crayon-sad" x="-12%" y="-12%" width="124%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2"/>
+    </filter>
+    <radialGradient id="bodyGradSad" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#7fc0e8"/>
+      <stop offset="55%" stop-color="#5BA8D6"/>
+      <stop offset="100%" stop-color="#3d82b0"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#crayon-sad)">
+    <!-- 脚 -->
+    <path d="M92 256 Q86 274 100 276 Q114 276 112 258 Z" fill="#3d82b0" stroke="#2a5a7a" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M148 258 Q146 276 160 276 Q174 274 168 256 Z" fill="#3d82b0" stroke="#2a5a7a" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 手臂 -->
+    <path d="M58 178 Q42 196 50 212 Q56 220 64 214 Q60 200 66 188 Z" fill="url(#bodyGradSad)" stroke="#2a5a7a" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M202 178 Q218 196 210 212 Q204 220 196 214 Q200 200 194 188 Z" fill="url(#bodyGradSad)" stroke="#2a5a7a" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 身体 -->
+    <path d="M130 92 C74 92 50 142 50 186 C50 236 84 262 130 262 C176 262 210 236 210 186 C210 142 186 92 130 92 Z" fill="url(#bodyGradSad)" stroke="#2a5a7a" stroke-width="3" stroke-linejoin="round"/>
+    <!-- 角 -->
+    <path d="M94 96 L86 62 L110 88 Z" fill="#3d82b0" stroke="#2a5a7a" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M166 96 L174 62 L150 88 Z" fill="#3d82b0" stroke="#2a5a7a" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 腮红 -->
+    <ellipse cx="78" cy="190" rx="11" ry="6.5" fill="#f2a6c2" opacity="0.6" stroke="none"/>
+    <ellipse cx="182" cy="190" rx="11" ry="6.5" fill="#f2a6c2" opacity="0.6" stroke="none"/>
+    <!-- 眉毛（下垂） -->
+    <path d="M88 132 Q98 142 114 137" fill="none" stroke="#2a5a7a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M146 137 Q162 142 172 132" fill="none" stroke="#2a5a7a" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- 眼睛 -->
+    <circle cx="104" cy="158" r="19" fill="#fff" stroke="#2a5a7a" stroke-width="2.5"/>
+    <circle cx="156" cy="158" r="19" fill="#fff" stroke="#2a5a7a" stroke-width="2.5"/>
+    <circle cx="106" cy="162" r="9.5" fill="#2a5a7a"/>
+    <circle cx="158" cy="162" r="9.5" fill="#2a5a7a"/>
+    <circle cx="103" cy="157" r="3.2" fill="#fff"/>
+    <circle cx="155" cy="157" r="3.2" fill="#fff"/>
+    <!-- 眼泪 -->
+    <path d="M96 178 Q93 190 98 194 Q103 190 100 178 Z" fill="#a8d8f0" stroke="#5BA8D6" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- 嘴巴（向下弯） -->
+    <path d="M108 206 Q130 190 152 206" fill="none" stroke="#2a5a7a" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>
